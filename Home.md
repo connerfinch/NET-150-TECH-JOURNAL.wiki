@@ -1,1 +1,1 @@
-# Conner Finch's Tech Journal
+# NET-150 - Finch
